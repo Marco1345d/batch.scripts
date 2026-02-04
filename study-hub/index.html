@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>منصة ذاكرة - موقع دراسي شامل</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">منصة <span>ذاكرة</span></div>
+      <div class="nav-links">
+        <a href="#paths">مسارات</a>
+        <a href="#tools">الأدوات</a>
+        <a href="#collab">تعاون</a>
+        <a href="#ideas">أفكار</a>
+      </div>
+      <button class="primary" data-action="start-now">ابدأ الآن</button>
+    </nav>
+    <div class="hero-content">
+      <div>
+        <p class="badge">منصة دراسية شاملة للطلاب المبدعين</p>
+        <h1>خلّي الدراسة ممتعة، مركزة، ومليانة إنجازات.</h1>
+        <p class="subtitle">كل شيء تحتاجه للحفظ، التنظيم، التعلم الجماعي، والمتابعة الذكية في مكان واحد.</p>
+        <div class="hero-actions">
+          <button class="primary" data-action="quick-signup">إنشاء حساب سريع</button>
+          <button class="ghost" data-action="explore-dashboard">استكشف اللوحة</button>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <h3>+82</h3>
+            <p>أداة تعلم</p>
+          </div>
+          <div>
+            <h3>+12</h3>
+            <p>طريقة حفظ</p>
+          </div>
+          <div>
+            <h3>24/7</h3>
+            <p>مساعد ذكي</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>لوحة يومك الدراسية</h2>
+        <ul>
+          <li>🎯 أهداف اليوم: 3 مهام مكتملة</li>
+          <li>📚 المواد النشطة: تاريخ، علوم، لغة عربية</li>
+          <li>⏱️ جلسة تركيز: 25 دقيقة</li>
+          <li>🧠 بطاقات تذكر: 12 بطاقة</li>
+          <li>👥 جلسة تعاون: 4 زملاء متصلين</li>
+        </ul>
+        <button class="secondary" id="focusSession">ابدأ جلسة تركيز</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="paths" class="section">
+      <h2>مسارات ذكية للحفظ والدراسة</h2>
+      <p class="section-sub">اختار المسار حسب أسلوبك: قصص، خرائط ذهنية، اختبارات سريعة، أو تعلم جماعي.</p>
+      <div class="grid three">
+        <article class="card">
+          <h3>مسار القصة الزمنية</h3>
+          <p>حوّل الأحداث التاريخية لخط زمني تفاعلي مع صور وأسئلة وملخصات صوتية.</p>
+          <div class="tags">
+            <span>تاريخ</span>
+            <span>خرائط</span>
+            <span>محاكاة</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>مسار الذاكرة السريعة</h3>
+          <p>جلسات مراجعة ذكية، فلاش كاردز، وتذكير تلقائي حسب منحنى النسيان.</p>
+          <div class="tags">
+            <span>فلاش كارد</span>
+            <span>تكرار متباعد</span>
+            <span>صوت</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>مسار الدراسة التعاونية</h3>
+          <p>غرف دراسة، سباقات أسئلة، لوحات مشاركة، وتحديات أسبوعية مع الأصدقاء.</p>
+          <div class="tags">
+            <span>فريق</span>
+            <span>مشاركة</span>
+            <span>تحديات</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tools" class="section alt">
+      <h2>أدوات احترافية في لوحة واحدة</h2>
+      <div class="grid four">
+        <article class="mini-card">
+          <h4>مخطط زمني تفاعلي</h4>
+          <p>اربط الأحداث بصور ومقاطع، وراجعها بأسلوب قصصي.</p>
+        </article>
+        <article class="mini-card">
+          <h4>مولد اختبارات سريع</h4>
+          <p>اكتب ملخصك، واحصل على أسئلة فورية مع تصحيح مباشر.</p>
+        </article>
+        <article class="mini-card">
+          <h4>جلسات تركيز Pomodoro</h4>
+          <p>مؤقت مرن مع موسيقى هادئة وإحصائيات الأداء.</p>
+        </article>
+        <article class="mini-card">
+          <h4>خرائط ذهنية</h4>
+          <p>خطّط الأفكار بصريًا واستخدم ألوان وملصقات ذكية.</p>
+        </article>
+        <article class="mini-card">
+          <h4>تذكير ذكي</h4>
+          <p>تنبيهات حسب صعوبة المعلومة وتاريخ آخر مراجعة.</p>
+        </article>
+        <article class="mini-card">
+          <h4>لوحة إنجازات</h4>
+          <p>شارات، مستويات، ومكافآت تحفيزية يومية.</p>
+        </article>
+        <article class="mini-card">
+          <h4>مساعد تلخيص</h4>
+          <p>حوّل النصوص الطويلة إلى نقاط مركزة وجداول.</p>
+        </article>
+        <article class="mini-card">
+          <h4>مشاركة ملفات</h4>
+          <p>ارفع مذكراتك وشارِكها مع فريقك بسهولة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>تجربة تفاعلية مباشرة</h2>
+      <div class="interactive">
+        <div class="panel">
+          <h3>بطاقات التذكر</h3>
+          <p>اضغط على البطاقة لقلبها.</p>
+          <div class="flashcards" id="flashcards"></div>
+          <button class="secondary" id="shuffleCards">خلط البطاقات</button>
+        </div>
+        <div class="panel">
+          <h3>اختبار سريع</h3>
+          <p>أدخل فكرة أو موضوع، وسننشئ لك سؤالين فورًا.</p>
+          <input id="quizInput" type="text" placeholder="مثال: الدولة الأموية" />
+          <button class="primary" id="generateQuiz">إنشاء أسئلة</button>
+          <div id="quizOutput" class="quiz-output"></div>
+        </div>
+        <div class="panel">
+          <h3>مؤقت التركيز</h3>
+          <p>جلسة تركيز لمدة 25 دقيقة مع عداد فوري.</p>
+          <div class="timer" id="timer">25:00</div>
+          <div class="timer-actions">
+            <button class="secondary" id="startTimer">ابدأ</button>
+            <button class="ghost" id="resetTimer">إعادة</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collab" class="section alt">
+      <h2>تعاون مع أصدقائك</h2>
+      <div class="collab">
+        <div>
+          <h3>غرفة دراسة مشتركة</h3>
+          <p>كوّن غرفة، شارك السبورة، وابدأ جلسة مراجعة جماعية.</p>
+          <ul class="checklist">
+            <li>📌 جدول مهام مشترك</li>
+            <li>🗣️ دردشة فورية وأسئلة سريعة</li>
+            <li>📊 لوحة نقاط لكل عضو</li>
+            <li>🎯 تحديات أسبوعية مع جوائز</li>
+          </ul>
+          <button class="primary" id="createRoom">إنشاء غرفة</button>
+        </div>
+        <div class="collab-board">
+          <h4>لوحة فريقك الآن</h4>
+          <div class="team">
+            <div class="member">ليان</div>
+            <div class="member">حسن</div>
+            <div class="member">نور</div>
+            <div class="member">فراس</div>
+          </div>
+          <p id="activeTask">جاري العمل على: تلخيص الوحدة الثانية.</p>
+          <div class="progress">
+            <span style="width: 68%"></span>
+          </div>
+          <small>68% مكتمل</small>
+          <div class="task-input">
+            <input id="taskInput" type="text" placeholder="أضف مهمة جديدة للفريق..." />
+            <button class="ghost" id="addTask">إضافة</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ideas" class="section">
+      <h2>200 فكرة عبقرية لتطوير دراستك</h2>
+      <p class="section-sub">اختر فكرة يومية أو استخدم المرشح للعثور على فكرة تناسب هدفك.</p>
+      <div class="ideas-controls">
+        <input id="ideaSearch" type="search" placeholder="ابحث عن فكرة..." />
+        <button class="secondary" id="randomIdea">فكرة عشوائية</button>
+      </div>
+      <div id="ideasList" class="ideas-list"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div>
+      <h3>منصة ذاكرة</h3>
+      <p>مشروع تجريبي يعرض تصورًا لموقع دراسي متكامل.</p>
+    </div>
+    <div>
+      <h4>أقسام سريعة</h4>
+      <ul>
+        <li>المسارات</li>
+        <li>الأدوات</li>
+        <li>التعاون</li>
+        <li>الأفكار</li>
+      </ul>
+    </div>
+    <div>
+      <h4>تواصل</h4>
+      <p>support@thakira.demo</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
